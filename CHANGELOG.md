@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -37,6 +37,13 @@ This release closes the following issue:
 
 <details>
 
+-   [`b4a2e1b`](https://github.com/stdlib-js/stdlib/commit/b4a2e1ba01b07bccde6cfea06f26200208a44806) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/mode` [(#16822)](https://github.com/stdlib-js/stdlib/pull/16822) _(by Razeen Shaheed)_
+-   [`841d75b`](https://github.com/stdlib-js/stdlib/commit/841d75be70eab074708c406ce8702e5b50252c26) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/skewness` [(#16823)](https://github.com/stdlib-js/stdlib/pull/16823) _(by Razeen Shaheed)_
+-   [`d102359`](https://github.com/stdlib-js/stdlib/commit/d1023598c9e3b9a8d65cf21e152790764de1c30e) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/variance` [(#16824)](https://github.com/stdlib-js/stdlib/pull/16824) _(by Razeen Shaheed)_
+-   [`63666fe`](https://github.com/stdlib-js/stdlib/commit/63666fe1f0d9fd47b0abf79becfcc7f4e3ff6750) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/entropy` [(#16815)](https://github.com/stdlib-js/stdlib/pull/16815) _(by Razeen Shaheed)_
+-   [`6c6990c`](https://github.com/stdlib-js/stdlib/commit/6c6990ccfd9b16a0b87a38302716c28b6720347a) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/kurtosis` [(#16816)](https://github.com/stdlib-js/stdlib/pull/16816) _(by Razeen Shaheed)_
+-   [`c7c0822`](https://github.com/stdlib-js/stdlib/commit/c7c08221c1448535b139b49ba46ce11bd83f9565) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/mean` [(#16817)](https://github.com/stdlib-js/stdlib/pull/16817) _(by Razeen Shaheed)_
+-   [`22dd39d`](https://github.com/stdlib-js/stdlib/commit/22dd39d3ad9862950aedee10baccceda90d2bbfa) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chisquare/mgf` [(#16818)](https://github.com/stdlib-js/stdlib/pull/16818) _(by Razeen Shaheed)_
 -   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
 -   [`a7915b9`](https://github.com/stdlib-js/stdlib/commit/a7915b990d5089df8dc941e80ab0614df4e539fa) - **test:** migrate `stats/base/dists/chisquare/entropy` to ULP-based assertions [(#15936)](https://github.com/stdlib-js/stdlib/pull/15936) _(by Philipp Burckhardt)_
 -   [`44c5b45`](https://github.com/stdlib-js/stdlib/commit/44c5b45f2a0904ab5208e0dd89d8dc718aaa475a) - **feat:** add C implementation for `stats/base/dists/chisquare/median` [(#14659)](https://github.com/stdlib-js/stdlib/pull/14659) _(by Philipp Burckhardt, Karan Anand)_
@@ -76,7 +83,7 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 8 people contributed to this release. Thank you to the following contributors:
+A total of 9 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Kamal Singh Rautela
@@ -84,6 +91,7 @@ A total of 8 people contributed to this release. Thank you to the following cont
 -   Neeraj Pathak
 -   Om-A-osc
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Siddhartha Mondal
 -   Vishal Gaikwad
 
